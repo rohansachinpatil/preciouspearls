@@ -114,6 +114,7 @@ p{font:400 var(--copy)/1.28 Courier,"Courier New",monospace;letter-spacing:-.025
 footer{display:grid;grid-template-columns:1fr 1fr;border-top:var(--edge)}
 footer a{display:flex;align-items:end;height:25vw;padding:var(--pad);font-weight:420;font-size:3.7vw;letter-spacing:-.046em;color:#696663}
 footer a+a{border-left:var(--edge)}
+footer .credit{grid-column:1/-1;justify-self:end;margin:10px var(--pad) var(--pad);padding:9px 12px;background:var(--ink);color:var(--paper);font-size:.68rem;letter-spacing:.13em;text-transform:uppercase}
 @media(hover:hover){
   .full-navigation>*:hover,.index-panel li button:hover,.plain-list button:hover,.plain-list a:hover{text-decoration:underline;text-underline-offset:.21em}
   .link:hover{opacity:.65}
