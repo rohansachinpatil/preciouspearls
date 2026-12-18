@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f6f5">
+  <meta name="description" content="Precious Pearls creates premium handmade jewellery in Nashik. Explore pearl necklaces, bracelets and earrings, or enquire about a custom order on 9284199812.">
+  <title>Precious Pearls — Handmade Jewellery | Nashik</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="shop.css">
+  <script src="store.js" defer></script>
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+  <script src="vendor/motion-mini.js" defer></script>
+  <script src="motion.js" defer></script>
+</head>
+<body id="top">
+  <header class="mast">
+    <nav class="full-navigation" aria-label="Main">
+      <button data-shop="All jewellery">Shop</button>
+      <a href="#philosophy">About</a>
+      <button data-page="orders">Orders</button>
+      <button data-page="journal">Journal</button>
+    </nav>
+    <button class="compact hamburger" data-page="menu" aria-label="Open menu">
+      <svg viewBox="0 0 42 20" aria-hidden="true"><path d="M1 2h40M1 10h40M1 18h40"/></svg>
+    </button>
+    <a href="#top" class="logo" aria-label="Precious Pearls home">
+      <span><b>P</b>recious <b>P</b>earls</span>
+    </a>
+    <nav class="full-navigation tools" aria-label="My shopping">
+      <button data-page="account">Saved<span class="saved-count"></span></button>
+      <button data-page="search">Search</button>
+      <button data-page="cart">Cart (<span class="count">0</span>)</button>
+    </nav>
+    <button class="compact bag" data-page="cart" aria-label="Shopping bag">
+      <svg viewBox="0 0 30 34" aria-hidden="true"><path d="M2.5 8.5h25v23h-25zM8.5 8.5v-1a6.5 6.5 0 0 1 13 0v1"/></svg>
+      <span class="count" hidden>0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="collection">
+      <picture>
+        <source media="(max-width: 700px) and (max-aspect-ratio: 10/17)" srcset="assets/mobile.webp">
+        <img src="assets/melusine.webp" width="1086" height="1448" fetchpriority="high" alt="A handmade pearl necklace with a green floral pendant worn with an ivory silk sari and jasmine flowers">
+      </picture>
+      <h1 id="collection"><span class="intro-line">Introducing:</span> <span class="brand-line">Precious Pearls</span></h1>
+      <div class="hero-copy">
+        <p>Premium quality, made by hand in Nashik. <span class="full-copy">Discover pearl necklaces, earrings and matching sets, or ask us to customise a piece for you.</span><span class="short-copy">Customisation available.</span></p>
+        <button class="link" data-shop="All jewellery">Shop now</button>
+      </div>
+    </section>
+
+    <section class="shelf best" aria-labelledby="best-title" data-shelf="Bestsellers">
+      <div class="shelf-title">
+        <h2 id="best-title">Best<span>–<br></span>sellers</h2>
+        <button class="link" data-shop="Bestsellers">Shop all</button>
+      </div>
+      <div class="rail" aria-label="Bestselling jewellery" tabindex="0"></div>
+      <div class="rail-pages" role="group" aria-label="Bestsellers pages"></div>
+      <button class="step prev" aria-label="Previous bestsellers" hidden></button>
+      <button class="step next" aria-label="Next bestsellers"></button>
+    </section>
+
+    <section class="directory spread" aria-label="Explore the shop">
+      <div class="menus">
+        <div class="index-panel">
+          <h2>Categories</h2>
+          <ul>
+            <li><button data-shop="Necklaces">Necklaces</button></li>
+            <li><button data-shop="Earrings">Earrings</button></li>
+            <li><button data-shop="Bracelets">Bracelets</button></li>
+            <li><button data-shop="Jewellery sets">Jewellery sets</button></li>
+            <li><button data-shop="Mangalsutras">Mangalsutras</button></li>
+          </ul>
+          <button class="link" data-shop="All jewellery">Shop all</button>
+        </div>
+        <div class="index-panel">
+          <h2>Collections</h2>
+          <ul>
+            <li><button data-shop="New arrivals">New arrivals</button></li>
+            <li><button data-shop="Lotus">Lotus</button></li>
+            <li><button data-shop="Pearls">Pearls</button></li>
+            <li><button data-shop="Bestsellers">Bestsellers</button></li>
+            <li><button data-shop="Black beads">Black beads</button></li>
+          </ul>
+          <button class="link" data-shop="All jewellery">Shop all</button>
+        </div>
+      </div>
+      <button class="image-link" data-item="emerald" aria-label="View the green lotus necklace">
+        <img class="editorial" src="assets/pearls.webp" loading="lazy" alt="A close look at the green floral pendant and multiple rows of pearls">
+      </button>
+    </section>
+
+    <section class="spread story philosophy" id="philosophy">
+      <picture>
+        <source media="(max-width: 700px)" srcset="assets/detail.webp">
+        <img class="editorial" src="assets/philosophy.webp" loading="lazy" alt="Pearl earrings and a burgundy sari in the afternoon sun">
+      </picture>
+      <div class="story-text">
+        <h2>Handmade in Nashik</h2>
+        <div>
+          <p>We make each piece by hand in Nashik. From the spacing of the beads to the fall of a pearl drop, we pay attention to how your jewellery looks and feels when you wear it.</p>
+          <button class="link" data-page="philosophy">Read more</button>
+        </div>
+        <img class="inset" src="assets/detail.webp" alt="Jasmine and a pearl drop earring" loading="lazy">
+      </div>
+    </section>
+
+    <section class="shelf new" aria-labelledby="new-title" data-shelf="New arrivals">
+      <div class="shelf-title">
+        <h2 id="new-title">New <br>arrivals</h2>
+        <button class="link" data-shop="New arrivals">Shop all</button>
+      </div>
+      <div class="rail" aria-label="New jewellery" tabindex="0"></div>
+      <div class="rail-pages" role="group" aria-label="New arrivals pages"></div>
+      <button class="step prev" aria-label="Previous arrivals" hidden></button>
+      <button class="step next" aria-label="Next arrivals"></button>
+    </section>
+
+    <section class="quotes" aria-label="From the collection">
+      <button class="step prev" aria-label="Previous note"></button>
+      <div aria-live="polite">
+        <h2>Customisation available</h2>
+        <p>Have an outfit or occasion in mind? Send us a photo and tell us what you’d like to change. We’ll discuss the design and price with you.</p>
+        <a class="link" href="https://wa.me/919284199812?text=Hi%20Precious%20Pearls%2C%20I%27d%20like%20to%20customise%20a%20piece." target="_blank" rel="noopener noreferrer">Enquire on WhatsApp</a>
+      </div>
+      <button class="step next" aria-label="Next note"></button>
+    </section>
+
+    <section class="spread story history" id="orders">
+      <picture>
+        <source media="(max-width: 700px)" srcset="assets/steps.webp">
+        <img class="editorial" src="assets/history.webp" loading="lazy" alt="Ivory silk and pearl jewellery against carved sandstone">
+      </picture>
+      <div class="story-text">
+        <h2>Orders &amp; enquiries</h2>
+        <div>
+          <p>For orders and custom requests, message us on WhatsApp at <a href="https://wa.me/919284199812" target="_blank" rel="noopener noreferrer">9284199812</a> or send a DM to <a href="https://www.instagram.com/precious_pearls_8/" target="_blank" rel="noopener noreferrer">@precious_pearls_8</a> on Instagram.</p>
+          <p>We dispatch orders in 10–15 days. Delivery time depends on your location.</p>
+          <strong>No cash on delivery (COD). No returns.</strong>
+          <button class="link" data-page="orders">How to order</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a href="https://www.instagram.com/precious_pearls_8/" rel="noopener noreferrer" target="_blank">Instagram</a>
+    <a href="https://wa.me/919284199812" rel="noopener noreferrer" target="_blank">WhatsApp</a>
+  </footer>
+  <dialog id="store" aria-labelledby="drawer-heading">
+    <div class="drawer-heading">
+      <button class="back" aria-label="Go back" hidden></button>
+      <h2 id="drawer-heading"></h2>
+      <button class="close" aria-label="Close"></button>
+    </div>
+    <div class="inside"></div>
+  </dialog>
+  <dialog id="viewer" aria-label="Product photographs">
+    <div class="viewer-heading">
+      <h2></h2>
+      <button class="close" aria-label="Close enlarged photograph"></button>
+    </div>
+    <div class="photo-window">
+      <button class="magnify" aria-label="Zoom in" aria-pressed="false">
+        <img alt="">
+      </button>
+    </div>
+    <div class="photo-controls">
+      <button class="step prev" aria-label="Previous photo"></button>
+      <span aria-live="polite"></span>
+      <button class="step next" aria-label="Next photo"></button>
+    </div>
+  </dialog>
+</body>
+</html>
+

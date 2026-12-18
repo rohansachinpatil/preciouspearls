@@ -1,0 +1,11 @@
+.git/
+.gitattributes
+.gitignore
+.vercel/
+node_modules/
+.env*
+.DS_Store
+Thumbs.db
+*.log
+README.md
+PROJECT-NOTES.txt
