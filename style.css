@@ -43,8 +43,19 @@ p{font:400 var(--copy)/1.28 Courier,"Courier New",monospace;letter-spacing:-.025
 .hero picture,.hero:after{position:absolute;inset:0;z-index:-1;pointer-events:none}
 .hero img{position:absolute;width:129%;height:auto;max-width:none;left:-14%;top:-16.21vw;filter:saturate(.85) contrast(.94)}
 @media(min-width:701px){
-  .hero{padding-bottom:clamp(4.1vw,65.4vw - 100svh,9.4vw)}
-  .hero picture:after{content:"";position:absolute;inset:0 auto 0 0;width:13vw;background:url(assets/melusine.webp) -18.8vw -16.21vw/129vw auto no-repeat;mask-image:linear-gradient(90deg,#000 36%,transparent 96%);filter:blur(3px) saturate(.84)}
+  .hero{
+    height:clamp(max(42vw,360px),100svh - max(54px,3.92vw),59.6vw);
+    --photo-w:clamp(89vw,(100svh - max(54px,3.92vw))*2.1,125.2vw);
+    --offset:calc(var(--photo-w)*-.128);
+    padding-bottom:3.3vw
+  }
+  .hero img{width:var(--photo-w);left:max(100% - var(--photo-w),52% - var(--photo-w)/2);top:var(--offset)}
+  .hero picture:after{
+    content:"";position:absolute;inset:0 auto 0 0;
+    width:clamp(16vw,81vw - var(--photo-w)*.52,32vw);
+    background:url(assets/melusine.webp) calc(var(--photo-w)*-.64) var(--offset)/calc(var(--photo-w)*4) calc(var(--photo-w)*4/3) no-repeat;
+    mask-image:linear-gradient(90deg,#000 74%,transparent 100%);filter:blur(7px) saturate(.84)
+  }
 }
 .hero:after{content:"";background:linear-gradient(90deg,rgba(39,29,19,.34),rgba(35,25,19,.1) 22%,transparent 48%),radial-gradient(ellipse 51% 42% at 5% 100%,rgba(34,26,17,.31),transparent),rgba(90,67,44,.032)}
 .hero h1{font-weight:500;line-height:.95;letter-spacing:-.024em}
