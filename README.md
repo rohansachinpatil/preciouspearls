@@ -21,3 +21,7 @@ Open `index.html` directly or run `python -m http.server 8000` in the repository
 - `motion.js` uses the bundled GSAP, ScrollTrigger and Motion libraries in `vendor/`. Reduced motion follows the visitor's device settings.
 
 Saved pieces, the cart and customisation drafts stay in the visitor's browser. Orders are sent only when a customer sends their message in WhatsApp.
+
+## Live Demo
+
+[Open the live application](https://preciouspearls.vercel.app)
